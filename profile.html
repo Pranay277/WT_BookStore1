@@ -2,36 +2,33 @@
 <html>
 <head>
     <title>My Profile</title>
+    <link rel="stylesheet" href="theme.css">
     <style>
-        body { font-family: sans-serif; padding: 20px; }
-        
-        .profile-box { 
-            border: 1px solid black; 
-            padding: 20px; 
-            max-width: 500px; 
+        body { padding: 20px; }
+        h1 { border-bottom: 2px solid var(--secondary); padding-bottom: 10px; }
+
+        .profile-box {
+            border: 1px solid var(--border);
+            padding: 20px;
+            max-width: 500px;
             margin-bottom: 20px;
+            background: var(--surface);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
         }
 
-      
-        table { 
-            width: 100%; 
-            border-collapse: collapse; 
-        }
-        table, th, td {
-            border: 1px solid black; 
-        }
-        th, td { 
-            padding: 10px; 
-            text-align: left;
-        }
+        th, td { text-align: left; }
 
-        .btn { 
-            padding: 8px 15px; 
-            cursor: pointer; 
-            border: 1px solid black;
-            background-color: #28a745;
-           
+        .btn {
+            padding: 8px 15px;
+            cursor: pointer;
+            border: 1px solid var(--primary-hover);
+            background-color: var(--primary);
+            color: var(--surface);
+            border-radius: 4px;
+            font-family: var(--font-body);
         }
+        .btn:hover { background-color: var(--primary-hover); }
     </style>
 </head>
 <body>
@@ -78,7 +75,7 @@
                 <th>Status</th>
             </tr>
             <tr>
-                <td colspan="4" style="text-align: center; color: gray;"><i>No past orders to display</i></td>
+                <td colspan="4" style="text-align: center; color: var(--ink-muted);"><i>No past orders to display</i></td>
             </tr>
         </table>
     </div>

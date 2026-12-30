@@ -1,0 +1,220 @@
+:root {
+    --bg: #f6efe4;
+    --surface: #fffdf8;
+    --surface-alt: #efe4d0;
+    --ink: #3b2416;
+    --ink-muted: #6e5440;
+    --link: #5c3a21;
+    --link-hover: #8b3a2b;
+    --primary: #8b3a2b;
+    --primary-hover: #702d21;
+    --secondary: #c08a3e;
+    --secondary-hover: #a4722d;
+    --success: #4a6b46;
+    --danger: #a83c32;
+    --border: #d8c3a5;
+    --shadow: 0 4px 14px rgba(59, 36, 22, 0.08);
+    --font-heading: Georgia, "Times New Roman", serif;
+    --font-body: Georgia, "Times New Roman", serif;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--ink);
+    background-color: var(--bg);
+    line-height: 1.5;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--ink);
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--link-hover);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-body);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    outline: 2px solid var(--secondary);
+    border-color: var(--secondary);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    background: var(--surface);
+}
+
+th, td {
+    border: 1px solid var(--border);
+    padding: 12px 10px;
+}
+
+th {
+    background-color: var(--surface-alt);
+    font-family: var(--font-heading);
+    color: var(--ink);
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--ink);
+    border-bottom: 3px solid var(--secondary);
+}
+
+.store-name {
+    font-family: var(--font-heading);
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: var(--secondary);
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-nav a {
+    color: var(--surface);
+}
+
+.top-nav a:hover {
+    color: var(--secondary);
+}
+
+.profile-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--secondary);
+    object-fit: cover;
+}
+
+.sec-nav {
+    text-align: center;
+    margin: 25px 0 20px;
+}
+
+.sec-nav a {
+    background-color: var(--primary);
+    color: var(--surface);
+    margin: 0 8px 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    border: 1px solid var(--primary-hover);
+    display: inline-block;
+}
+
+.sec-nav a:hover {
+    background-color: var(--primary-hover);
+    color: var(--surface);
+}
+
+.book-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(59, 36, 22, 0.14);
+}
+
+.book-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.book-card h3 {
+    font-size: 16px;
+    margin: 8px 0 6px;
+}
+
+.book-card p {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 16px;
+    margin: 6px 0;
+}
+
+.stars {
+    color: #c98a2e;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 10px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    font-family: var(--font-body);
+    display: inline-block;
+}
+
+.btn-cart {
+    background: var(--secondary);
+    color: var(--surface);
+}
+
+.btn-cart:hover {
+    background: var(--secondary-hover);
+    color: var(--surface);
+}
+
+.btn-buy {
+    background: var(--primary);
+    color: var(--surface);
+}
+
+.btn-buy:hover {
+    background: var(--primary-hover);
+    color: var(--surface);
+}
+
+.error-message {
+    color: var(--danger);
+    font-size: 14px;
+    text-align: center;
+}

@@ -2,69 +2,38 @@
 <html>
 <head>
     <title>Book Store | Catalog</title>
+    <link rel="stylesheet" href="theme.css">
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: white; }
-        a { text-decoration: none; color: black; }
-
-        .top-nav { 
-            display: flex; justify-content: space-between; align-items: center; 
-            padding: 15px 30px; background-color: black; border-bottom: 1px solid #333;
-        }
-        .store-name { font-size: 24px; font-weight: bold; color: #28a745; }
-        .top-right { display: flex; align-items: center; gap: 20px; }
-        .top-nav a { color: white; }
-        .profile-logo { width: 40px; height: 40px; border-radius: 50%; border: 1px solid #ccc; }
-
-        .sec-nav { text-align: center; margin-top: 20px; margin-bottom: 20px; }
-        .sec-nav a { 
-            background-color: #28a745; color: white; margin: 0 10px; 
-            padding: 10px 20px; font-size: 16px; border-radius: 4px; display: inline-block;
-        }
-        .sec-nav a:hover { background-color: #218838; }
-
-    
-        .catalog-container { 
-            display: flex; 
-            max-width: 1350px; 
-            margin: 0 auto; 
-            padding: 20px; 
+        .catalog-container {
+            display: flex;
+            max-width: 1350px;
+            margin: 0 auto;
+            padding: 20px;
         }
 
-        .sidebar { 
-            width: 250px; 
-            border: 1px solid #ddd; 
-            padding: 20px; 
+        .sidebar {
+            width: 250px;
+            border: 1px solid var(--border);
+            padding: 20px;
             border-radius: 8px;
-            background-color: #f9f9f9;
+            background-color: var(--surface);
+            box-shadow: var(--shadow);
             height: fit-content;
         }
-        .sidebar h3 { margin-top: 0; border-bottom: 1px solid #ccc; padding-bottom: 10px; }
+        .sidebar h3 { margin-top: 0; border-bottom: 2px solid var(--border); padding-bottom: 10px; }
         .filter-label { display: block; margin-bottom: 10px; font-size: 16px; cursor: pointer; }
 
-        .books-area { 
-            flex: 1; 
-            padding-left: 30px; 
-        }
-        
-        
-        .books-grid { 
-            display: flex; 
-            flex-wrap: wrap; 
-            gap: 20px; 
-            justify-content: flex-start;
+        .books-area {
+            flex: 1;
+            padding-left: 30px;
         }
 
-        .book-card { 
-            background: white; border: 1px solid #ddd; padding: 15px; 
-            width: 220px; text-align: center; border-radius: 8px;
+        .books-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: flex-start;
         }
-        .book-card img { width: 100%; height: 250px; object-fit: contain; margin-bottom: 10px; }
-        .stars { color: #f39c12; font-size: 14px; margin-bottom: 5px; }
-        
-        .button-group { display: flex; gap: 10px; margin-top: 10px; }
-        .btn { padding: 10px; border: none; cursor: pointer; border-radius: 4px; width: 100%; text-align: center; font-size: 14px; }
-        .btn-cart { background: #28a745; color: white; }
-        .btn-buy { background: #ff9900; color: black; }
     </style>
 </head>
 <body>

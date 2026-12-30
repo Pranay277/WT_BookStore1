@@ -2,47 +2,47 @@
 <html>
 <head>
     <title>Login & Sign Up | Book Store</title>
+    <link rel="stylesheet" href="theme.css">
     <style>
-        body { 
-            display: flex; 
+        body {
+            display: flex;
             flex-direction: column;
-            justify-content: center; 
-            align-items: center; 
+            justify-content: center;
+            align-items: center;
             min-height: 100vh;
-            font-family: sans-serif; 
-            background: #eee; 
             gap: 40px;
             margin: 0;
             padding: 40px 0;
         }
-        .box { 
-            background: white; 
-            padding: 30px; 
-            border: 1px solid #ccc; 
-            border-radius: 8px; 
-            width: 300px; 
+        .box {
+            background: var(--surface);
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            width: 300px;
+            box-shadow: var(--shadow);
         }
-        input { 
-            width: 100%; 
-            padding: 8px; 
-            margin: 10px 0; 
+        .box h2 { text-align: center; border-bottom: 2px solid var(--secondary); padding-bottom: 10px; margin-top: 0; }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
             box-sizing: border-box;
         }
-        .btn { 
-            width: 100%; 
-            background: #28a745; 
-            color: white; 
-            border: none; 
-            padding: 10px; 
-            cursor: pointer; 
+        .btn {
+            width: 100%;
+            background: var(--primary);
+            color: var(--surface);
+            border: 1px solid var(--primary-hover);
+            padding: 10px;
+            cursor: pointer;
             border-radius: 4px;
             margin-top: 10px;
+            font-family: var(--font-body);
         }
-        .btn:hover {
-            background: #218838;
-        }
+        .btn:hover { background: var(--primary-hover); }
         .error-message {
-            color: red;
+            color: var(--danger);
             font-size: 14px;
             text-align: center;
             margin-top: 5px;

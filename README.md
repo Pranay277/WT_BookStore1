@@ -2,6 +2,8 @@
 
 A static front-end web application for an online bookstore built with plain HTML, CSS, and vanilla JavaScript. No build step, framework, or backend is required.
 
+The interface uses a warm, literary bookstore theme — parchment backgrounds, espresso-brown headers, antique-gold and terracotta accents, and serif typography — shared across every page through `theme.css`.
+
 ## Pages
 
 | File | Description |
@@ -17,8 +19,9 @@ A static front-end web application for an online bookstore built with plain HTML
 
 ## Features
 
-- Responsive book grids with cover images, star ratings, and INR pricing.
-- Category-based catalog layout with filter options.
+- Bookstore-themed UI with a shared `theme.css` (warm parchment palette, serif type, styled nav/cards/buttons/tables).
+- Responsive book grids with cover images, star ratings, and INR (₹) pricing.
+- Category-based catalog layout with a sidebar filter (checkbox UI).
 - Client-side form validation for login, sign up, and payment using regular expressions.
 - Multi-page navigation flow: Home → Catalog → Cart → Payment → Order Confirmation.
 
@@ -34,6 +37,7 @@ A static front-end web application for an online bookstore built with plain HTML
 ├── userlogin.html
 ├── SignUp.html
 ├── profile.html
+├── theme.css
 └── images/
     ├── autobiographs and bio graphs/
     ├── mangas/
@@ -42,6 +46,14 @@ A static front-end web application for an online bookstore built with plain HTML
 ```
 
 Book cover and banner images live under `images/` (31 files across four folders).
+
+## Theme
+
+The visual style is centralized in `theme.css` and applied to all pages:
+
+- Palette: parchment `#f6efe4`, surface `#fffdf8`, espresso `#3b2416`, terracotta `#8b3a2b`, antique gold `#c08a3e`.
+- Typography: Georgia/serif for a classic bookshop feel.
+- Shared components: dark header with gold branding, terracotta nav buttons, warm book cards, and consistent form/table styling.
 
 ## Getting Started
 
@@ -58,3 +70,4 @@ Then visit `http://localhost:8000`.
 - This is a static UI prototype: cart, login, sign-up, and order data are hardcoded and not persisted to a server or database.
 - Some navigation links (New Release, Favorites, My Purchase, Edit Profile, Cart / Buy Now buttons) are placeholders (`#`).
 - Form validation runs in the browser only; no real payment processing is performed.
+- `bookscatlog.html` keeps its original filename (typo) to avoid breaking existing links.

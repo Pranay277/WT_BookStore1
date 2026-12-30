@@ -2,33 +2,33 @@
 <html>
 <head>
     <title>My Cart | Book Store</title>
+    <link rel="stylesheet" href="theme.css">
     <style>
-        body { 
-            font-family: Arial, sans-serif; 
-            padding: 40px; 
-            background-color: white;
-            max-width: 800px; 
-            margin: auto; 
+        body {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
         }
-        h1 { border-bottom: 2px solid black; padding-bottom: 10px; }
-        
-        table { width: 100%; border-collapse: collapse; margin-top: 20px; border: 1px solid black; }
-        th, td { border: 1px solid black; padding: 15px 10px; text-align: center; }
-        th { background-color: #eee; }
-        
+        h1 { border-bottom: 2px solid var(--secondary); padding-bottom: 10px; }
+
+        table { margin-top: 20px; }
+        th, td { text-align: center; }
+
         .cart-img { width: 60px; height: 80px; object-fit: contain; }
-        
-        .checkout-btn { 
-            background: #28a745; 
-            padding: 10px 20px; 
-            text-decoration: none; 
-            color: white; 
-            float: right; 
-            margin-top: 20px; 
-            border: 1px solid black;
+
+        .checkout-btn {
+            background: var(--primary);
+            padding: 10px 20px;
+            text-decoration: none;
+            color: var(--surface);
+            float: right;
+            margin-top: 20px;
+            border: 1px solid var(--primary-hover);
+            border-radius: 4px;
         }
-        
-        .remove { color: red; text-decoration: underline; font-size: 14px; }
+        .checkout-btn:hover { background: var(--primary-hover); }
+
+        .remove { color: var(--danger); text-decoration: underline; font-size: 14px; }
     </style>
 </head>
 <body>
@@ -70,7 +70,7 @@
     <br>
     <a href="payment.html" class="checkout-btn">Proceed to Payment</a>
 
-    <a href="index.html" style="display: inline-block; margin-top: 30px; color: black; text-decoration: underline;">Go Back to Home</a>
+    <a href="index.html" style="display: inline-block; margin-top: 30px; color: var(--link); text-decoration: underline;">Go Back to Home</a>
 
 </body>
 </html>
